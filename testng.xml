@@ -1,0 +1,11 @@
+<suite name="XMLDDTSuite">
+ 
+    <test name="LoginTests">
+ 
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+ 
+    </test>
+ 
+</suite>
